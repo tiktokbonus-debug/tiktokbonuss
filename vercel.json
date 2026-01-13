@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/tiktok",
+      "destination": "/tiktok-app/index.html"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "/server/_core/index.ts"
+    }
+  ]
+}
